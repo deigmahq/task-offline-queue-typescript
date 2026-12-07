@@ -38,7 +38,8 @@ export function mergeActions(
 
 /**
  * The changes the person made that the server has not heard about yet. Whatever is handed to the
- * transport stays "pending" until the server takes it.
+ * transport stays "pending" until the server takes it. Changes come from the app's own screens and
+ * from its share extension, which hands its changes over when the app is next opened.
  */
 export class ActionQueue {
   private queued: QueuedAction[] = [];
